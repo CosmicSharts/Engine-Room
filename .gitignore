@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+Engine Room.app/
+Engine Room.zip
+*.tape
+__pycache__/
